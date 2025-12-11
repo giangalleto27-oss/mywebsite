@@ -1,0 +1,432 @@
+body {
+    background-color: #bbefd1;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1A1A1A;
+    text-align: center;
+}
+
+/* ========== LOGIN PAGE ========== */
+
+.login-header {
+    margin-top: 80px;
+    font-size: 35px;
+    color: #0E7C62;
+}
+
+.login-header2 {
+    margin-top: 5px;
+    font-size: 25px;
+    color: #075842;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.username,
+.password,
+.login-btn,
+.register-btn {
+    width: 320px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.username,
+.password {
+    padding: 15px;
+    border: 2px solid #0E7C62;
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    outline: none;
+}
+
+.username:focus,
+.password:focus {
+    border-color: #075842;
+}
+
+.login-btn {
+    padding: 15px;
+    border: none;
+    background-color: #0E7C62;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #075842;
+}
+
+.register-btn {
+    padding: 15px;
+    font-size: 15px;
+    color: #1A1A1A;
+}
+
+.register-btn a {
+    color: #0E7C62;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.register-btn a:hover {
+    color: #075842;
+}
+
+/* ========== REGISTRATION PAGE ========== */
+
+.registration-container {
+    background-color: #FFFFFF;
+    border: 2px solid #0E7C62;
+    border-radius: 18px;
+    padding: 50px 40px;
+    max-width: 450px;
+    margin: 60px auto;
+    box-sizing: border-box;
+    text-align: left;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.reg-header {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #0E7C62;
+}
+
+.reg-p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    color: #1A1A1A;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: #0E7C62;
+    font-size: 18px;
+}
+
+.username-reg,
+.password-reg,
+.comfirm-pass {
+    width: 90%;
+    padding: 10px 15px 10px 40px;
+    border: 2px solid #93D7B7;
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.username-reg:focus,
+.password-reg:focus,
+.comfirm-pass:focus {
+    border-color: #0E7C62;
+}
+
+.button-wrapper {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.cancel-btn,
+.create-btn {
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 2px solid #0E7C62;
+}
+
+.cancel-btn {
+    background-color: #FFFFFF;
+    color: #0E7C62;
+}
+
+.cancel-btn:hover {
+    background-color: #F5F5EB;
+}
+
+.create-btn {
+    background-color: #0E7C62;
+    color: white;
+}
+
+.create-btn:hover {
+    background-color: #075842;
+}
+
+/* ========== LIBRARY PAGE ========== */
+
+.library-container {
+    width: 85%;
+    margin: 40px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.current-user {
+    text-align: left;
+    margin-left: 40px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.library-header {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.library-subheader {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.addbook-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.addbook-container input,
+.addbook-container select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+.create-btn {
+    padding: 8px 14px;
+    background: #0E7C62;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.create-btn:hover {
+    background: #075842;
+}
+
+.book-list-container {
+    width: 90%;
+    height: 300px;
+    margin: auto;
+    background: #f4f4f4;
+    border-radius: 10px;
+    padding: 10px 15px;
+    overflow-y: auto;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+.book-list-header {
+    display: flex;
+    font-weight: bold;
+    background: #e0f2e9;
+    padding: 8px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 2px solid #ccc;
+}
+
+.book-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    gap: 10px;
+}
+
+.book-item .book-col,
+.book-list-header > div {
+    word-break: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
+}
+
+.title-col {
+    flex: 2;
+}
+.author-col {
+    flex: 2;
+}
+.genre-col {
+    flex: 1.5;
+}
+.status-col {
+    flex: 1;
+}
+.delete-col {
+    flex: 1;
+}
+
+hr {
+    border: none;
+    border-bottom: 1px solid #ddd;
+    margin: 5px 0;
+}
+
+.status-select {
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+.delete-btn {
+    margin-top: 6px;
+    padding: 6px 10px;
+    background: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.library-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.edit-btn {
+    background: #0E7C62;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background: #075842;
+}
+
+.cancel-btn {
+    background: #f0ad4e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout-btn {
+    background: #5a5a5a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ========== LANDING PAGE ========== */
+
+.landing-container {
+    margin-top: 120px;
+    text-align: center;
+}
+
+.landing-title {
+    font-size: 45px;
+    color: #0E7C62;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.landing-quote {
+    font-size: 18px;
+    color: #075842;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.landing-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.landing-btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.login-btn-landing {
+    background-color: #0E7C62;
+    color: white;
+}
+
+.login-btn-landing:hover {
+    background-color: #075842;
+}
+
+.register-btn-landing {
+    background-color: #ffffff;
+    border: 2px solid #0E7C62;
+    color: #0E7C62;
+}
+
+.register-btn-landing:hover {
+    background-color: #F5F5EB;
+    border-color: #075842;
+    color: #075842;
+}
+
+/* ========== SUCCESS & ERROR MESSAGE (ADDED) ========== */
+
+.success-box {
+    background-color: #e4f7ec;
+    border: 2px solid #0E7C62;
+    padding: 12px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #0E7C62;
+}
+
+.success-box a {
+    color: #075842;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.error-msg {
+    background-color: #ffd9d9;
+    border: 2px solid #ff6b6b;
+    padding: 10px;
+    border-radius: 10px;
+    color: #a30000;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
